@@ -1,0 +1,10 @@
+<h2>{% if task %}Edit{% else %}Add{% endif %} Task</h2>
+<form method="POST">
+  {% csrf_token %}
+  <input type="text" name="title" placeholder="Title" value="{{ task.title|default:'' }}">
+  <textarea name="description" placeholder="Description">{{ task.description|default:'' }}</textarea>
+  {% if task %}
+  <label><input type="checkbox" name="complete" {% if task.complete %}checked{% endif %}> Complete</label>
+  {% endif %}
+  <button type="submit">Save</button>
+</form>

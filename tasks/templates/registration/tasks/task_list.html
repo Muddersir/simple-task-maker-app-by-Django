@@ -1,0 +1,13 @@
+<h1>My Tasks</h1>
+<a href="{% url 'create-task' %}">Add Task</a>
+<ul>
+  {% for task in tasks %}
+  <li>
+    {% if task.complete %}<s>{{ task.title }}</s>{% else %}{{ task.title }}{% endif %}
+    <a href="{% url 'update-task' task.id %}">Edit</a> |
+    <a href="{% url 'delete-task' task.id %}">Delete</a>
+  </li>
+  {% empty %}
+  <p>No tasks yet!</p>
+  {% endfor %}
+</ul>
