@@ -6,5 +6,5 @@ A simple Django-based task management web app.
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/your-username/taskmanager.git
-   cd taskmanager
+   git clone https://github.com/Muddersir/simple-task-maker-app-by-Django.git
+   ```
